@@ -58,7 +58,6 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        /* Mengaktifkan transisi smooth scrolling otomatis ke setiap section */
         html {
             scroll-behavior: smooth;
         }
@@ -67,19 +66,16 @@
             font-family: 'Inter', sans-serif;
         }
 
-        /* Memberikan jarak aman di atas agar section tidak tertutup header yang fixed */
         section {
             scroll-margin-top: 90px;
         }
 
-        /* Custom Scrollbar */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #0f172a; }
         .light ::-webkit-scrollbar-track { background: #f1f5f9; }
         ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #06b6d4; }
-        
-        /* Scroll Reveal Animation CSS */
+
         .reveal {
             opacity: 0;
             transform: translateY(40px);
@@ -90,12 +86,15 @@
             transform: translateY(0);
         }
         .delay-100 { transition-delay: 100ms; }
+        .delay-150 { transition-delay: 150ms; }
         .delay-200 { transition-delay: 200ms; }
+        .delay-250 { transition-delay: 250ms; }
         .delay-300 { transition-delay: 300ms; }
+        .delay-350 { transition-delay: 350ms; }
         .delay-400 { transition-delay: 400ms; }
+        .delay-450 { transition-delay: 450ms; }
         .delay-500 { transition-delay: 500ms; }
-        
-        /* Animated Gradient Text */
+
         .text-gradient {
             background-size: 200% auto;
             animation: textShine 4s linear infinite;
@@ -104,7 +103,6 @@
             to { background-position: 200% center; }
         }
 
-        /* Slide Up + Fade Animation for Badge Text */
         .slide-text {
             display: inline-block;
             opacity: 1;
@@ -128,13 +126,11 @@
     <header class="fixed top-0 left-0 right-0 z-50 bg-slate-900/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-800 dark:border-slate-800/60 transition-colors">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
-                <!-- Logo & Animated Name -->
                 <a href="#hero" class="flex items-center space-x-3 group">
                     <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-emerald-500 flex items-center justify-center p-1.5 shadow-lg shadow-cyan-500/20 group-hover:scale-110 transition-all duration-300 shrink-0">
                         <img src="https://lh3.googleusercontent.com/d/1RTx0JKRAPloKyld5HnhcXosFTgDcBENS" alt="Logo AF" class="w-full h-full object-contain filter drop-shadow-sm">
                     </div>
                     <div class="flex flex-col overflow-hidden w-48 sm:w-56 relative">
-                        <!-- Kontainer marquee dengan masking khusus teks berjalan -->
                         <div class="flex w-max animate-marquee-rtl [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
                             <div class="flex shrink-0 space-x-6 pr-6">
                                 <span class="font-extrabold text-sm sm:text-base tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-slate-100 via-cyan-300 to-emerald-400">
@@ -147,12 +143,10 @@
                                 </span>
                             </div>
                         </div>
-                        <!-- Tulisan Content Creator dipisah agar tetap jelas tanpa efek gelap/pudar -->
                         <span class="text-[10px] tracking-widest uppercase font-medium text-cyan-400">Content Creator</span>
                     </div>
                 </a>
 
-                <!-- Desktop Menu -->
                 <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-medium text-slate-300">
                     <a href="#about" class="px-3 py-2 rounded-lg hover:text-cyan-400 hover:bg-slate-800/50 transition-all">About</a>
                     <a href="#experience" class="px-3 py-2 rounded-lg hover:text-cyan-400 hover:bg-slate-800/50 transition-all">Experience</a>
@@ -163,17 +157,15 @@
                     <a href="#contact" class="px-3 py-2 rounded-lg hover:text-cyan-400 hover:bg-slate-800/50 transition-all">Contact</a>
                 </nav>
 
-                <!-- Actions -->
                 <div class="flex items-center space-x-3">
                     <button id="themeToggle" aria-label="Toggle Theme" class="p-2.5 rounded-xl bg-slate-800 text-slate-300 hover:text-cyan-400 hover:bg-slate-700 transition-all border border-slate-700/50 hover:scale-110 hover:rotate-12">
                         <i id="themeIcon" class="fas fa-moon text-lg"></i>
                     </button>
-                    
+
                     <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider text-slate-950 bg-gradient-to-r from-cyan-400 to-emerald-400 hover:from-cyan-300 hover:to-emerald-300 transition-all shadow-md shadow-cyan-500/20 hover:shadow-cyan-500/40 hover:-translate-y-0.5 active:translate-y-0">
                         Hire Me
                     </a>
 
-                    <!-- Mobile Menu Button -->
                     <button id="mobileMenuBtn" aria-label="Toggle Navigation Menu" class="md:hidden p-2.5 rounded-xl bg-slate-800 text-slate-300 hover:bg-slate-700 focus:outline-none">
                         <i class="fas fa-bars text-xl"></i>
                     </button>
@@ -181,7 +173,6 @@
             </div>
         </div>
 
-        <!-- Mobile Menu Dropdown -->
         <div id="mobileMenu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-6 space-y-2">
             <a href="#about" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:text-cyan-400 hover:bg-slate-800 transition-colors">About</a>
             <a href="#experience" class="mobile-link block px-3 py-2 rounded-lg text-slate-300 hover:text-cyan-400 hover:bg-slate-800 transition-colors">Experience</a>
@@ -201,9 +192,8 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
+
                 <div class="lg:col-span-7 text-center lg:text-left space-y-6 reveal">
-                    <!-- Static Badge Box with Slide Up Text -->
                     <div class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs sm:text-sm font-semibold shadow-inner h-9 overflow-hidden">
                         <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 shrink-0"></span>
                         <span id="slideBadgeText" class="slide-text tracking-wide">Content Creator</span>
@@ -291,15 +281,15 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
                 <div class="bg-slate-800/40 dark:bg-slate-900/50 border border-slate-800 p-8 rounded-3xl space-y-4 shadow-xl reveal">
                     <h4 class="text-xl font-bold text-slate-100">Latar Belakang & Passion</h4>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            Saya Anandra Fahri Nazzahran, lulusan D3 Teknik Komputer dari <strong class="text-slate-100">Politeknik Harapan Bersama Tegal (2024)</strong> dengan IPK <span class="text-emerald-400 font-bold">3,64</span>. Selama studi, saya aktif dalam kegiatan akademik, praktikum, dan berbagai struktur organisasi kepemimpinan.
-                        </p>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            Perjalanan karir saya membentang dari industri percetakan fisik hingga pemasaran digital modern. Sebagai <strong class="text-cyan-400">Content Creator</strong>, <strong class="text-cyan-400">Advertiser</strong>, dan <strong class="text-cyan-400">Graphic Designer</strong>, saya memadukan logika teknikal komputer dengan estetika komunikasi visual.
-                        </p>
-                        <p class="text-slate-300 text-sm leading-relaxed">
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Saya Anandra Fahri Nazzahran, lulusan D3 Teknik Komputer dari <strong class="text-slate-100">Politeknik Harapan Bersama Tegal (2024)</strong> dengan IPK <span class="text-emerald-400 font-bold">3,64</span>. Selama studi, saya aktif dalam kegiatan akademik, praktikum, dan berbagai struktur organisasi kepemimpinan.
+                    </p>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Perjalanan karir saya membentang dari industri percetakan fisik hingga pemasaran digital modern. Sebagai <strong class="text-cyan-400">Content Creator</strong>, <strong class="text-cyan-400">Advertiser</strong>, dan <strong class="text-cyan-400">Graphic Designer</strong>, saya memadukan logika teknikal komputer dengan estetika komunikasi visual.
+                    </p>
+                    <p class="text-slate-300 text-sm leading-relaxed">
                         Saya juga memiliki pemahaman mendalam mengenai manajemen media sosial, mulai dari strategi pertumbuhan organik, optimasi algoritma, hingga analisis metrik kinerja seperti <span class="text-slate-100 font-medium">reach</span>, <span class="text-slate-100 font-medium">engagement</span>, dan konversi untuk mendorong hasil yang terukur.
-                        </p>
+                    </p>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -332,14 +322,14 @@
                             <i class="fas fa-calendar-check"></i>
                         </div>
                         <h5 class="font-bold text-slate-100 text-base mb-1">Content Strategy</h5>
-                        <p class="text-slate-400 text-xs">Perencanaan ide konten secara sistematis menggunakan Trello dan Publer Planner.</p>
+                        <p class="text-slate-400 text-xs">Perencanaan ide konten secara sistematis menggunakan Trello, Sheets, Publer, & Tebar.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-   <!-- Experience Section -->
+    <!-- Experience Section -->
     <section id="experience" class="py-20 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center space-y-4 mb-16 reveal">
@@ -351,7 +341,6 @@
             </div>
 
             <div class="relative max-w-4xl mx-auto">
-                <!-- Timeline Line -->
                 <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-cyan-500/50 via-emerald-500/50 to-slate-800 -translate-x-1/2 hidden md:block"></div>
 
                 <div class="space-y-12">
@@ -455,64 +444,104 @@
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- Skills & Tools Section (2 Baris: 5 di atas, 4 di bawah) -->
     <section id="skills" class="py-20 bg-slate-900/50 dark:bg-slate-900/30 border-y border-slate-800/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16 reveal">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-12 reveal">
                 <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold">Capabilities</h2>
                 <h3 class="text-2xl sm:text-4xl font-extrabold text-slate-100 dark:text-white">
                     Keahlian & Perangkat Lunak
                 </h3>
-                <p class="text-slate-400 text-sm">Kombinasi software utama dan keahlian eksekusi kreatif harian.</p>
+                <p class="text-slate-400 text-sm">Kombinasi software kreatif, manajemen data konten, automasi upload, dan AI tools dalam alur kerja harian.</p>
             </div>
 
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mb-12">
-                <div class="bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-cyan-500/50 hover:shadow-cyan-500/10 transition-all duration-300 group reveal delay-100">
-                    <div class="w-12 h-12 mx-auto rounded-xl bg-slate-800 flex items-center justify-center text-slate-100 text-2xl font-bold mb-3 border border-slate-700 group-hover:bg-cyan-500 group-hover:text-slate-900 transition-colors">
-                        <i class="fas fa-scissors group-hover:scale-110 transition-transform"></i>
+            <!-- Susunan 2 Baris: Baris 1 (5 item) & Baris 2 (4 item) -->
+            <div class="max-w-6xl mx-auto space-y-4">
+                <!-- Baris Atas: 5 Kartu -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <!-- 1. CapCut -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-cyan-500/50 hover:shadow-cyan-500/10 transition-all duration-300 group reveal delay-100">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-slate-800 flex items-center justify-center text-slate-100 text-2xl font-bold mb-3 border border-slate-700 group-hover:bg-cyan-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-scissors group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-cyan-400 transition-colors">CapCut</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-cyan-300 block mt-1 font-medium transition-colors">Video Editing</span>
                     </div>
-                    <h5 class="font-bold text-slate-100 text-sm group-hover:text-cyan-400 transition-colors">CapCut</h5>
-                    <span class="text-[10px] text-slate-400 group-hover:text-cyan-300 block mt-1 font-medium transition-colors">Video Editing</span>
+
+                    <!-- 2. Canva -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-cyan-400/50 hover:shadow-cyan-400/10 transition-all duration-300 group reveal delay-150">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center text-2xl font-bold mb-3 border border-cyan-500/30 group-hover:bg-cyan-400 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-paint-brush group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-cyan-300 transition-colors">Canva</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-cyan-200 block mt-1 font-medium transition-colors">Quick Visuals</span>
+                    </div>
+
+                    <!-- 3. CorelDraw -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-emerald-500/50 hover:shadow-emerald-500/10 transition-all duration-300 group reveal delay-200">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-2xl font-bold mb-3 border border-emerald-500/30 group-hover:bg-emerald-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-bezier-curve group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-emerald-400 transition-colors">CorelDraw</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-emerald-300 block mt-1 font-medium transition-colors">Vector & Layout</span>
+                    </div>
+
+                    <!-- 4. Photoshop -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-blue-500/50 hover:shadow-blue-500/10 transition-all duration-300 group reveal delay-250">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center text-2xl font-bold mb-3 border border-blue-500/30 group-hover:bg-blue-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-image group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-blue-400 transition-colors">Photoshop</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-blue-300 block mt-1 font-medium transition-colors">Photo Manipulation</span>
+                    </div>
+
+                    <!-- 5. Trello -->
+                    <div class="skill-card col-span-2 sm:col-span-1 bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-indigo-500/50 hover:shadow-indigo-500/10 transition-all duration-300 group reveal delay-300">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-2xl font-bold mb-3 border border-indigo-500/30 group-hover:bg-indigo-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-tasks group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-indigo-400 transition-colors">Trello</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-indigo-300 block mt-1 font-medium transition-colors">Content Planner</span>
+                    </div>
                 </div>
 
-                <div class="bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-cyan-400/50 hover:shadow-cyan-400/10 transition-all duration-300 group reveal delay-200">
-                    <div class="w-12 h-12 mx-auto rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center text-2xl font-bold mb-3 border border-cyan-500/30 group-hover:bg-cyan-400 group-hover:text-slate-900 transition-colors">
-                        <i class="fas fa-paint-brush group-hover:scale-110 transition-transform"></i>
+                <!-- Baris Bawah: 4 Kartu -->
+                <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
+                    <!-- 6. Google Sheets -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-teal-500/50 hover:shadow-teal-500/10 transition-all duration-300 group reveal delay-350">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-2xl font-bold mb-3 border border-teal-500/30 group-hover:bg-teal-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-file-excel group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-teal-400 transition-colors">Google Sheets</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-teal-300 block mt-1 font-medium transition-colors">Content Matrix & Data</span>
                     </div>
-                    <h5 class="font-bold text-slate-100 text-sm group-hover:text-cyan-300 transition-colors">Canva</h5>
-                    <span class="text-[10px] text-slate-400 group-hover:text-cyan-200 block mt-1 font-medium transition-colors">Quick Visuals</span>
-                </div>
 
-                <div class="bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-emerald-500/50 hover:shadow-emerald-500/10 transition-all duration-300 group reveal delay-300">
-                    <div class="w-12 h-12 mx-auto rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-2xl font-bold mb-3 border border-emerald-500/30 group-hover:bg-emerald-500 group-hover:text-slate-900 transition-colors">
-                        <i class="fas fa-bezier-curve group-hover:scale-110 transition-transform"></i>
+                    <!-- 7. Publer & Tebar -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-amber-500/50 hover:shadow-amber-500/10 transition-all duration-300 group reveal delay-400">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-2xl font-bold mb-3 border border-amber-500/30 group-hover:bg-amber-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-cloud-upload-alt group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-amber-400 transition-colors">Publer & Tebar</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-amber-300 block mt-1 font-medium transition-colors">Auto-Upload & Schedule</span>
                     </div>
-                    <h5 class="font-bold text-slate-100 text-sm group-hover:text-emerald-400 transition-colors">CorelDraw</h5>
-                    <span class="text-[10px] text-slate-400 group-hover:text-emerald-300 block mt-1 font-medium transition-colors">Vector & Layout</span>
-                </div>
 
-                <div class="bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-blue-500/50 hover:shadow-blue-500/10 transition-all duration-300 group reveal delay-400">
-                    <div class="w-12 h-12 mx-auto rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center text-2xl font-bold mb-3 border border-blue-500/30 group-hover:bg-blue-500 group-hover:text-slate-900 transition-colors">
-                        <i class="fas fa-image group-hover:scale-110 transition-transform"></i>
+                    <!-- 8. AI Video Tools -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-fuchsia-500/50 hover:shadow-fuchsia-500/10 transition-all duration-300 group reveal delay-450">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-fuchsia-500/20 text-fuchsia-300 flex items-center justify-center text-2xl font-bold mb-3 border border-fuchsia-500/30 group-hover:bg-fuchsia-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fas fa-wand-magic-sparkles group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-fuchsia-400 transition-colors">AI Video Tools</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-fuchsia-300 block mt-1 font-medium transition-colors">AI Generation & Edit</span>
                     </div>
-                    <h5 class="font-bold text-slate-100 text-sm group-hover:text-blue-400 transition-colors">Photoshop</h5>
-                    <span class="text-[10px] text-slate-400 group-hover:text-blue-300 block mt-1 font-medium transition-colors">Photo Manipulation</span>
-                </div>
 
-                <div class="bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-indigo-500/50 hover:shadow-indigo-500/10 transition-all duration-300 group reveal delay-500">
-                    <div class="w-12 h-12 mx-auto rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-2xl font-bold mb-3 border border-indigo-500/30 group-hover:bg-indigo-500 group-hover:text-slate-900 transition-colors">
-                        <i class="fas fa-tasks group-hover:scale-110 transition-transform"></i>
+                    <!-- 9. Meta Business -->
+                    <div class="skill-card bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-sky-500/50 hover:shadow-sky-500/10 transition-all duration-300 group reveal delay-500">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center text-2xl font-bold mb-3 border border-sky-500/30 group-hover:bg-sky-500 group-hover:text-slate-900 transition-colors">
+                            <i class="fab fa-meta group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h5 class="font-bold text-slate-100 text-sm group-hover:text-sky-400 transition-colors">Meta Business</h5>
+                        <span class="text-[10px] text-slate-400 group-hover:text-sky-300 block mt-1 font-medium transition-colors">Ads & Analytics</span>
                     </div>
-                    <h5 class="font-bold text-slate-100 text-sm group-hover:text-indigo-400 transition-colors">Trello</h5>
-                    <span class="text-[10px] text-slate-400 group-hover:text-indigo-300 block mt-1 font-medium transition-colors">Content Planner</span>
-                </div>
-
-                <div class="bg-slate-800/50 dark:bg-slate-900/80 border border-slate-700/60 p-5 rounded-2xl text-center hover:bg-slate-800 hover:-translate-y-2 hover:shadow-xl hover:border-amber-500/50 hover:shadow-amber-500/10 transition-all duration-300 group reveal delay-500">
-                    <div class="w-12 h-12 mx-auto rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-2xl font-bold mb-3 border border-amber-500/30 group-hover:bg-amber-500 group-hover:text-slate-900 transition-colors">
-                        <i class="fas fa-table group-hover:scale-110 transition-transform"></i>
-                    </div>
-                    <h5 class="font-bold text-slate-100 text-sm group-hover:text-amber-400 transition-colors">Publer / Sheets</h5>
-                    <span class="text-[10px] text-slate-400 group-hover:text-amber-300 block mt-1 font-medium transition-colors">Social Management</span>
                 </div>
             </div>
         </div>
@@ -526,29 +555,26 @@
                 <h3 class="text-2xl sm:text-4xl font-extrabold text-slate-100 dark:text-white">
                     Portofolio Projek
                 </h3>
-                <p class="text-slate-400 text-sm">Kumpulan hasil karya desain grafis, editing video, dan perencanaan konten.</p>
+                <p class="text-slate-400 text-sm">Kumpulan hasil karya desain grafis, editing video, video berbasis AI, dan perencanaan konten.</p>
             </div>
 
-            <!-- Filter Tabs -->
             <div class="flex flex-col items-center justify-center gap-2 mb-10 reveal delay-100">
                 <div class="flex flex-wrap items-center justify-center gap-2">
                     <button id="btn-projects" onclick="filterPortfolio('projects', event)" class="filter-btn active px-5 py-2.5 rounded-xl text-xs font-bold bg-cyan-500 text-slate-950 transition-all hover:scale-105 shadow-lg shadow-cyan-500/20">Projects</button>
                     <button onclick="filterPortfolio('design', event)" class="filter-btn px-5 py-2.5 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 hover:text-white transition-all hover:scale-105">Graphic Design</button>
                     <button onclick="filterPortfolio('video', event)" class="filter-btn px-5 py-2.5 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 hover:text-white transition-all hover:scale-105">Video Editing</button>
+                    <button onclick="filterPortfolio('ai-video', event)" class="filter-btn px-5 py-2.5 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 hover:text-white transition-all hover:scale-105 flex items-center gap-1.5"><i class="fas fa-sparkles text-fuchsia-400 text-[10px]"></i> AI Video</button>
                     <button onclick="filterPortfolio('planning', event)" class="filter-btn px-5 py-2.5 rounded-xl text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700 hover:text-white transition-all hover:scale-105">Content Planning</button>
                 </div>
-                <!-- Petunjuk Interaktif -->
                 <p class="text-[11px] text-slate-400 flex items-center gap-1.5 mt-2 animate-pulse">
-                    <i class="fas fa-lightbulb text-amber-400 text-xs"></i> 
+                    <i class="fas fa-lightbulb text-amber-400 text-xs"></i>
                     <span>Klik kategori di atas untuk memfilter & melihat lebih banyak karya.</span>
                 </p>
             </div>
 
-            <!-- Gallery Grid -->
             <div id="portfolioGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
-                <!-- ===== GRAPHIC DESIGN (3 BOX) ===== -->
-                <!-- Design 1 (Tampil di Projects) -->
+                <!-- ===== GRAPHIC DESIGN ===== -->
                 <div class="portfolio-item design main-project group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-100" onclick="openModal('Desain Branding Produk Backpack', 'Desain etalase & promosi produk Backpack Bossfa dengan penataan warna kontras Hijau Army serta elemen visual interaktif.', 'Graphic Design', 'https://drive.google.com/file/d/1PUj3V91Qx_TeN4RjE-pjZst_DZ-v2lM8/preview', false)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1PUj3V91Qx_TeN4RjE-pjZst_DZ-v2lM8" alt="Backpack Product Design" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
@@ -563,7 +589,6 @@
                     </div>
                 </div>
 
-                <!-- Design 2 -->
                 <div class="portfolio-item design group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-200" onclick="openModal('Pitcar Group - Poster Service', 'Desain Peringatan untuk rutin dalam service mobil agar berkendara lebih aman.', 'Graphic Design', 'https://drive.google.com/file/d/13tiOekCzz0TEi1KZ8HOyhGyCWsjyIwzH/preview', false)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/13tiOekCzz0TEi1KZ8HOyhGyCWsjyIwzH" alt="Pitcar Service Feed" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/ffffff?text=Pitcar+post+service';">
@@ -578,7 +603,6 @@
                     </div>
                 </div>
 
-                <!-- Design 3 -->
                 <div class="portfolio-item design group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-300" onclick="openModal('Poster Hari Kartini', 'Desain ucapan memperingati Hari Kartini dengan tipografi estetis, kuotasi bermakna, dan nuansa kebudayaan.', 'Graphic Design', 'https://drive.google.com/file/d/1HdsRs3UzGvbhsrAVH-FVAJ2gnX51bzaL/preview', false)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1HdsRs3UzGvbhsrAVH-FVAJ2gnX51bzaL" alt="Hari Kartini Poster" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
@@ -593,8 +617,7 @@
                     </div>
                 </div>
 
-                <!-- ===== VIDEO EDITING (4 BOX) ===== -->
-                <!-- Video 1 (Nomor 1 - Tampil di Projects: Video Informatif Kondisi Era Sekarang) -->
+                <!-- ===== VIDEO EDITING ===== -->
                 <div class="portfolio-item video main-project group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-100" onclick="openModal('Konten Informatif Era Sekarang', 'Konten video edukatif & informatif yang membahas kondisi serta tantangan di era modern.', 'Video Editing', 'https://drive.google.com/file/d/1MqP8F2q_gP2UkfNstflS10_g1Lvn80My/preview', true)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1KdWLIbzfVfl_erx6sIufuviH-1tlm3-5" alt="Video Content Informatif Anandra" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/ffffff?text=Konten+Informatif';">
@@ -609,7 +632,6 @@
                     </div>
                 </div>
 
-                <!-- Video 2 (Nomor 2 - Video Ads / Iklan Promosi) -->
                 <div class="portfolio-item video group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-150" onclick="openModal('Video Ads Promosi Produk', 'Video komersial iklan promosi produk dengan teknik penyorotan keunggulan produk (product highlight) secara menarik.', 'Video Editing', 'https://drive.google.com/file/d/1yVG8JOoIA3qxZFYJcbMqj2hgq6IzJD1R/preview', true)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1yVG8JOoIA3qxZFYJcbMqj2hgq6IzJD1R" alt="Video Ads Promosi Produk" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/06b6d4?text=Video+Ads+Promosi';">
@@ -624,7 +646,6 @@
                     </div>
                 </div>
 
-                <!-- Video 3 (Nomor 3 - Commercial Reels Promosi) -->
                 <div class="portfolio-item video group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-200" onclick="openModal('Video Commercial Reels Promosi', 'Video reels dinamis dengan tempo editing cepat & efek transisi modern untuk penjangkauan audiens luas.', 'Video Editing', 'https://drive.google.com/file/d/1pGKZGoO6wotR_ok-5_qVv9vZJYLFllsj/preview', true)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1pGKZGoO6wotR_ok-5_qVv9vZJYLFllsj" alt="Video Reels Promosi" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/06b6d4?text=Reels+Promosi+Produk';">
@@ -639,7 +660,6 @@
                     </div>
                 </div>
 
-                <!-- Video 4 (Nomor 4 - Daily Content) -->
                 <div class="portfolio-item video group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-300" onclick="openModal('Daily Content Social Media', 'Editing video konten harian untuk meningkatkan keterlibatan (engagement) audiens secara konsisten.', 'Video Editing', 'https://drive.google.com/file/d/1CcRg6PKI1oFxkMQuZ6CK44MPVhPVUHQi/preview', true)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1CcRg6PKI1oFxkMQuZ6CK44MPVhPVUHQi" alt="Video Daily Content" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/22c55e?text=Video+Daily+Content';">
@@ -654,8 +674,50 @@
                     </div>
                 </div>
 
-                <!-- ===== CONTENT PLANNING (3 BOX) ===== -->
-                <!-- Planning 1 (Tampil di Projects) -->
+                <!-- ===== AI VIDEO EDITING ===== -->
+                <div class="portfolio-item ai-video group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-fuchsia-500/50 transition-all cursor-pointer reveal delay-100" onclick="openModal('AI Edukasi: Memanaskan Motor', 'Konten video berbasis AI yang menjelaskan fungsi dan cara yang tepat memanaskan mesin motor sebelum berkendara.', 'AI Video Editing', 'https://drive.google.com/file/d/1CIgNotoT_QAZHHDI1lvytho1KoTxtift/preview', true)">
+                    <div class="relative overflow-hidden aspect-video bg-slate-800">
+                        <img src="https://lh3.googleusercontent.com/d/1CIgNotoT_QAZHHDI1lvytho1KoTxtift" alt="AI Video Memanaskan Motor" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/e879f9?text=AI+Memanaskan+Motor';">
+                        <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="px-4 py-2 rounded-xl bg-fuchsia-500 text-slate-950 font-bold text-xs"><i class="fas fa-play mr-1"></i> Play AI Video</span>
+                        </div>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] text-fuchsia-400 font-bold uppercase tracking-wider flex items-center gap-1"><i class="fas fa-sparkles text-[9px]"></i> AI Video Editing</span>
+                        <h4 class="font-bold text-slate-100 text-base">AI: Memanaskan Motor</h4>
+                        <p class="text-slate-400 text-xs line-clamp-2">Penjelasan AI mengenai fungsi dan langkah tepat memanaskan mesin motor sebelum digunakan.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item ai-video group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-fuchsia-500/50 transition-all cursor-pointer reveal delay-200" onclick="openModal('AI Edukasi: Rambut Ban Motor', 'Video berbasis AI yang membahas fungsi dan fakta seputar rambut halus (vent spews) pada ban motor.', 'AI Video Editing', 'https://drive.google.com/file/d/1bv0Qjdn6uEIUEZeiFWuvm9n_eFfrrQ4l/preview', true)">
+                    <div class="relative overflow-hidden aspect-video bg-slate-800">
+                        <img src="https://lh3.googleusercontent.com/d/1bv0Qjdn6uEIUEZeiFWuvm9n_eFfrrQ4l" alt="AI Video Rambut Ban Motor" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/e879f9?text=AI+Rambut+Ban+Motor';">
+                        <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="px-4 py-2 rounded-xl bg-fuchsia-500 text-slate-950 font-bold text-xs"><i class="fas fa-play mr-1"></i> Play AI Video</span>
+                        </div>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] text-fuchsia-400 font-bold uppercase tracking-wider flex items-center gap-1"><i class="fas fa-sparkles text-[9px]"></i> AI Video Editing</span>
+                        <h4 class="font-bold text-slate-100 text-base">AI: Rambut Ban Motor</h4>
+                        <p class="text-slate-400 text-xs line-clamp-2">Bahasan AI mengenai fungsi dan fakta tentang rambut ban motor.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item ai-video group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-fuchsia-500/50 transition-all cursor-pointer reveal delay-300" onclick="openModal('AI Edukasi: Lampu ABS Mobil', 'Konten edukasi berbasis AI yang mengulas arti indikator dan cara kerja lampu ABS pada mobil.', 'AI Video Editing', 'https://drive.google.com/file/d/1qBd3DXwevD572BWC5eMXRIxaiMrG5Jdp/preview', true)">
+                    <div class="relative overflow-hidden aspect-video bg-slate-800">
+                        <img src="https://lh3.googleusercontent.com/d/1qBd3DXwevD572BWC5eMXRIxaiMrG5Jdp" alt="AI Video Lampu ABS Mobil" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/e879f9?text=AI+Lampu+ABS+Mobil';">
+                        <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="px-4 py-2 rounded-xl bg-fuchsia-500 text-slate-950 font-bold text-xs"><i class="fas fa-play mr-1"></i> Play AI Video</span>
+                        </div>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] text-fuchsia-400 font-bold uppercase tracking-wider flex items-center gap-1"><i class="fas fa-sparkles text-[9px]"></i> AI Video Editing</span>
+                        <h4 class="font-bold text-slate-100 text-base">AI: Lampu ABS Mobil</h4>
+                        <p class="text-slate-400 text-xs line-clamp-2">Penjelasan AI mengenai fungsi indikator dan sistem lampu ABS pada mobil.</p>
+                    </div>
+                </div>
+
+                <!-- ===== CONTENT PLANNING ===== -->
                 <div class="portfolio-item planning main-project group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-100" onclick="openModal('Manajemen Content Plan Trello', 'Perencanaan jadwal tayang konten bulanan, ideasi stok video, dan pipeline pengerjaan desain menggunakan Trello Board.', 'Content Planning', 'https://drive.google.com/file/d/1v4SGS_71tz5NOWCqDadl99E72TFjqIJz/preview', false)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1v4SGS_71tz5NOWCqDadl99E72TFjqIJz" alt="Trello Planner" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
@@ -670,8 +732,7 @@
                     </div>
                 </div>
 
-                <!-- Planning 2 -->
-                <div class="portfolio-item planning group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-200" onclick="openModal('Penjadwalan Konten Publer', 'Strategi automasi tayang dan analisis performa media sosial secara terukur.', 'Content Planning', 'https://drive.google.com/file/d/1qDEC6fXmpHTOSBMNn3kv3903tXuqb0Ow/preview', false)">
+                <div class="portfolio-item planning group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-200" onclick="openModal('Penjadwalan Konten Publer & Tebar', 'Strategi automasi upload, penjadwalan tayang, dan analisis performa media sosial secara terukur.', 'Content Planning', 'https://drive.google.com/file/d/1qDEC6fXmpHTOSBMNn3kv3903tXuqb0Ow/preview', false)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1qDEC6fXmpHTOSBMNn3kv3903tXuqb0Ow" alt="Publer Spreadsheet Plan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
@@ -680,12 +741,11 @@
                     </div>
                     <div class="p-5 space-y-2">
                         <span class="text-[10px] text-cyan-400 font-bold uppercase tracking-wider">Content Planning</span>
-                        <h4 class="font-bold text-slate-100 text-base">Penjadwalan Konten Publer</h4>
-                        <p class="text-slate-400 text-xs line-clamp-2">Strategi automasi tayang dan analisis performa media sosial secara terukur.</p>
+                        <h4 class="font-bold text-slate-100 text-base">Auto-Upload Publer & Tebar</h4>
+                        <p class="text-slate-400 text-xs line-clamp-2">Strategi automasi upload, penjadwalan tayang, dan analisis performa media sosial secara terukur.</p>
                     </div>
                 </div>
 
-                <!-- Planning 3 -->
                 <div class="portfolio-item planning group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-cyan-500/50 transition-all cursor-pointer reveal delay-300" onclick="openModal('Kalender Konten Strategis Spreadsheet', 'Pemetaan topik konten, copywriting hashtag, serta timeline pengerjaan aset visual secara komprehensif.', 'Content Planning', 'https://drive.google.com/file/d/1ww8dSWzs7kI0kv57_wcgDvyV0gFTK4XE/preview', false)">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1ww8dSWzs7kI0kv57_wcgDvyV0gFTK4XE" alt="Spreadsheet Content Strategy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
@@ -702,7 +762,6 @@
 
             </div>
 
-            <!-- Dynamic Google Drive Link Button -->
             <div class="mt-16 text-center reveal delay-200">
                 <a id="driveLinkBtn" href="https://drive.google.com/drive/folders/1_Av-9wuBXA4xe8yFujtRizs4j8DXREwQ?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-3 px-8 py-4 rounded-2xl font-bold text-slate-950 bg-gradient-to-r from-amber-400 via-emerald-400 to-cyan-400 hover:from-amber-300 hover:to-cyan-300 transition-all shadow-xl shadow-emerald-500/20 hover:shadow-emerald-500/40 hover:-translate-y-1.5 group border border-slate-700/50">
                     <div class="bg-white/20 p-2 rounded-xl group-hover:rotate-12 transition-transform duration-300">
@@ -715,7 +774,7 @@
         </div>
     </section>
 
-    <!-- ===== SEKSI BARU: MOST VIRAL CONTENT (4 CARD KHUSUS & LANGSUNG KE LINK IG) ===== -->
+    <!-- Most Viral Content Section -->
     <section id="viral-content" class="py-20 bg-slate-900/40 border-t border-slate-800/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center space-y-4 mb-12 reveal">
@@ -726,10 +785,7 @@
                 <p class="text-slate-400 text-sm">Kumpulan konten pilihan yang berhasil mencatatkan jangkauan, interaksi, dan views tertinggi.</p>
             </div>
 
-            <!-- Grid 4 Card Viral -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-
-                <!-- Card Viral 1 -->
                 <a href="https://www.instagram.com/reel/Dea9PojAkpI/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-amber-500/50 hover:-translate-y-1 transition-all flex flex-col reveal delay-100">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1T3yMn-_yJT_x8BoTOhQOemTFJhrViose" alt="Viral Content 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/f59e0b?text=Viral+Reel+1';">
@@ -750,7 +806,6 @@
                     </div>
                 </a>
 
-                <!-- Card Viral 2 -->
                 <a href="https://www.instagram.com/reel/Dcf18fJjgfN/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-amber-500/50 hover:-translate-y-1 transition-all flex flex-col reveal delay-200">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/13-IpLclcTgFMFmT8EJYFEqBGrxgRj6yi" alt="Viral Content 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/f59e0b?text=Viral+Reel+2';">
@@ -771,7 +826,6 @@
                     </div>
                 </a>
 
-                <!-- Card Viral 3 -->
                 <a href="https://www.instagram.com/reel/De3xhaHyjQh/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-amber-500/50 hover:-translate-y-1 transition-all flex flex-col reveal delay-300">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1s-tfZPbqnDTkXTcjvX6O0gRR-MaLyZXB" alt="Viral Content 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/f59e0b?text=Viral+Reel+3';">
@@ -792,7 +846,6 @@
                     </div>
                 </a>
 
-                <!-- Card Viral 4 -->
                 <a href="https://www.instagram.com/reel/DfO8DJjyGBn/" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-amber-500/50 hover:-translate-y-1 transition-all flex flex-col reveal delay-400">
                     <div class="relative overflow-hidden aspect-video bg-slate-800">
                         <img src="https://lh3.googleusercontent.com/d/1naOR5x8bifXNz1MBgRINAy7k8l4bBbtG" alt="Viral Content 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/800x450/1e293b/f59e0b?text=Viral+Reel+4';">
@@ -812,7 +865,6 @@
                         </div>
                     </div>
                 </a>
-
             </div>
         </div>
     </section>
@@ -917,10 +969,7 @@
                 <p class="text-slate-400 text-sm">Mari terhubung atau diskusikan peluang kerja sama melalui tautan di bawah ini.</p>
             </div>
 
-            <!-- Centered Contact Grid Links -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto reveal delay-200">
-                
-                <!-- WhatsApp Direct -->
                 <a href="https://wa.me/62895384246263" target="_blank" rel="noopener noreferrer" class="p-6 bg-slate-900 border border-slate-800 rounded-2xl hover:border-emerald-500/50 hover:bg-slate-800/50 transition-all group flex flex-col items-center text-center space-y-3 shadow-lg">
                     <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-2xl font-bold group-hover:scale-110 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-all">
                         <i class="fab fa-whatsapp"></i>
@@ -932,7 +981,6 @@
                     </div>
                 </a>
 
-                <!-- LinkedIn Profile -->
                 <a href="https://www.linkedin.com/in/anandra-fahri-nazzahran" target="_blank" rel="noopener noreferrer" class="p-6 bg-slate-900 border border-slate-800 rounded-2xl hover:border-blue-500/50 hover:bg-slate-800/50 transition-all group flex flex-col items-center text-center space-y-3 shadow-lg">
                     <div class="w-14 h-14 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-2xl font-bold group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
                         <i class="fab fa-linkedin-in"></i>
@@ -944,7 +992,6 @@
                     </div>
                 </a>
 
-                <!-- Email Resmi -->
                 <a href="mailto:anandfahri26@gmail.com" class="p-6 bg-slate-900 border border-slate-800 rounded-2xl hover:border-cyan-500/50 hover:bg-slate-800/50 transition-all group flex flex-col items-center text-center space-y-3 shadow-lg">
                     <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-2xl font-bold group-hover:scale-110 group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
                         <i class="fas fa-envelope"></i>
@@ -956,18 +1003,16 @@
                     </div>
                 </a>
 
-                <!-- Instagram -->
-                <a href="https://instagram.com/anandfhr_" target="_blank" rel="noopener noreferrer" class="p-6 bg-slate-900 border border-slate-800 rounded-2xl hover:border-purple-500/50 hover:bg-slate-800/50 transition-all group flex flex-col items-center text-center space-y-3 shadow-lg">
+                <a href="https://www.instagram.com/nand.sign_/" target="_blank" rel="noopener noreferrer" class="p-6 bg-slate-900 border border-slate-800 rounded-2xl hover:border-purple-500/50 hover:bg-slate-800/50 transition-all group flex flex-col items-center text-center space-y-3 shadow-lg">
                     <div class="w-14 h-14 rounded-2xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl font-bold group-hover:scale-110 group-hover:bg-purple-600 group-hover:text-white transition-all">
                         <i class="fab fa-instagram"></i>
                     </div>
                     <div>
                         <span class="text-[10px] uppercase font-bold text-purple-400 tracking-wider block mb-0.5">Instagram</span>
-                        <h4 class="text-sm font-bold text-slate-100">@anandfhr_</h4>
+                        <h4 class="text-sm font-bold text-slate-100">@nand.sign_</h4>
                         <p class="text-[11px] text-slate-400 mt-1">Portofolio Feed</p>
                     </div>
                 </a>
-
             </div>
         </div>
     </section>
@@ -980,10 +1025,8 @@
             </button>
             <span id="modalCategory" class="text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 inline-block">Category</span>
             <h3 id="modalTitle" class="text-xl font-bold text-slate-100">Judul Proyek</h3>
-            
-            <div id="modalMediaContainer" class="rounded-xl overflow-hidden aspect-video bg-slate-800 border border-slate-700/50 flex items-center justify-center">
-                <!-- Will be dynamically populated -->
-            </div>
+
+            <div id="modalMediaContainer" class="rounded-xl overflow-hidden aspect-video bg-slate-800 border border-slate-700/50 flex items-center justify-center"></div>
 
             <p id="modalDescription" class="text-slate-300 text-xs leading-relaxed">Deskripsi lengkap proyek akan muncul di sini.</p>
             <div class="pt-2 flex justify-end">
@@ -1000,15 +1043,13 @@
                 <a href="https://www.linkedin.com/in/anandra-fahri-nazzahran" target="_blank" class="hover:text-blue-400 transition-colors"><i class="fab fa-linkedin"></i></a>
                 <a href="https://wa.me/62895384246263" target="_blank" class="hover:text-emerald-400 transition-colors"><i class="fab fa-whatsapp"></i></a>
                 <a href="mailto:anandfahri26@gmail.com" class="hover:text-cyan-400 transition-colors"><i class="fas fa-envelope"></i></a>
-                <a href="https://instagram.com/anandfhr_" target="_blank" class="hover:text-purple-400 transition-colors"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.instagram.com/nand.sign_/" target="_blank" class="hover:text-purple-400 transition-colors"><i class="fab fa-instagram"></i></a>
             </div>
             <p class="flex items-center gap-1">Dibuat dengan <i class="fas fa-heart text-red-500"></i> & Kreativitas Modern</p>
         </div>
     </footer>
 
-    <!-- JavaScript for Animations & Modals -->
     <script>
-        // 1. Slide Up + Fade Animation for Badge Text
         const badgeRoles = [
             "Content Creator",
             "Content Planner",
@@ -1042,12 +1083,10 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             cycleSlideBadgeText();
-            // Inisialisasi otomatis filter portofolio ke mode "projects" saat halaman dimuat
             const btnProjects = document.getElementById('btn-projects');
             filterPortfolio('projects', { target: btnProjects });
         });
 
-        // 2. Scroll Reveal Animation Setup
         function revealElements() {
             var reveals = document.querySelectorAll(".reveal");
             for (var i = 0; i < reveals.length; i++) {
@@ -1061,24 +1100,23 @@
         window.addEventListener("scroll", revealElements);
         revealElements();
 
-        // 3. Portfolio Filter Tabs (Custom Rules: Projects vs Categories + Dynamic Drive Links)
         function filterPortfolio(category, evt) {
             const items = document.querySelectorAll('.portfolio-item');
             const buttons = document.querySelectorAll('.filter-btn');
 
-            // Reset semua style tombol filter
             buttons.forEach(btn => {
                 btn.classList.remove('bg-cyan-500', 'text-slate-950', 'shadow-lg', 'font-bold');
                 btn.classList.add('bg-slate-800/80', 'text-slate-300', 'font-semibold');
             });
 
-            // Terapkan style aktif pada tombol yang diklik/diinisialisasi
-            if (evt && evt.target) {
+            if (evt && evt.currentTarget) {
+                evt.currentTarget.classList.remove('bg-slate-800/80', 'text-slate-300', 'font-semibold');
+                evt.currentTarget.classList.add('bg-cyan-500', 'text-slate-950', 'shadow-lg', 'font-bold');
+            } else if (evt && evt.target) {
                 evt.target.classList.remove('bg-slate-800/80', 'text-slate-300', 'font-semibold');
                 evt.target.classList.add('bg-cyan-500', 'text-slate-950', 'shadow-lg', 'font-bold');
             }
 
-            // Update Link Google Drive Secara Dinamis Sesuai Kategori
             const driveBtn = document.getElementById('driveLinkBtn');
             const driveText = document.getElementById('driveLinkText');
 
@@ -1088,47 +1126,41 @@
             } else if (category === 'video') {
                 driveBtn.href = "https://drive.google.com/drive/folders/1QCZCGmgrBuxMjjPEsc-k0A5F-QDOumVI?usp=drive_link";
                 driveText.innerText = "Lihat Folder Video Editing di Drive";
+            } else if (category === 'ai-video') {
+                driveBtn.href = "https://drive.google.com/drive/folders/1WhkR2wDgKKmtI8wpKb79obO5rNudDM42?hl=ID";
+                driveText.innerText = "Lihat Folder AI Video di Drive";
             } else if (category === 'planning') {
                 driveBtn.href = "https://drive.google.com/drive/folders/1_Av-9wuBXA4xe8yFujtRizs4j8DXREwQ?usp=sharing";
                 driveText.innerText = "Lihat Folder Content Planning di Drive";
             } else {
-                // Default / Projects
                 driveBtn.href = "https://drive.google.com/drive/folders/1_Av-9wuBXA4xe8yFujtRizs4j8DXREwQ?usp=sharing";
                 driveText.innerText = "Lihat Semua Projek di Google Drive";
             }
 
-            // Tampilkan/sembunyikan item sesuai kategori yang dipilih
             items.forEach((item, index) => {
                 item.style.display = 'none';
                 item.classList.remove('active');
-                
+
                 if (category === 'projects') {
-                    // Hanya menampilkan 1 item utama dari tiap kategori (Total 3 Box)
                     if (item.classList.contains('main-project')) {
                         item.style.display = 'block';
                         setTimeout(() => item.classList.add('active'), 50 * index);
                     }
                 } else if (item.classList.contains(category)) {
-                    // Menampilkan semua item sesuai kategori spesifik yang diklik
                     item.style.display = 'block';
                     setTimeout(() => item.classList.add('active'), 50 * index);
                 }
             });
         }
 
-        // 4. Modal Functions with Google Drive Preview (Iframe) Support
         function openModal(title, description, category, mediaSrc, isVideo = false) {
             document.getElementById('modalTitle').innerText = title;
             document.getElementById('modalDescription').innerText = description;
             document.getElementById('modalCategory').innerText = category;
-            
+
             const mediaContainer = document.getElementById('modalMediaContainer');
-            
-            if (mediaSrc.includes('drive.google.com')) {
-                mediaContainer.innerHTML = `
-                    <iframe src="${mediaSrc}" class="w-full h-full border-0" allow="autoplay" allowfullscreen></iframe>
-                `;
-            } else if (isVideo) {
+
+            if (mediaSrc.includes('drive.google.com') || isVideo) {
                 mediaContainer.innerHTML = `
                     <iframe src="${mediaSrc}" class="w-full h-full border-0" allow="autoplay" allowfullscreen></iframe>
                 `;
@@ -1153,7 +1185,6 @@
             }
         }
 
-        // 5. Theme Toggle Functionality
         const themeToggleBtn = document.getElementById('themeToggle');
         const themeIcon = document.getElementById('themeIcon');
         themeToggleBtn.addEventListener('click', () => {
@@ -1164,7 +1195,6 @@
             themeIcon.classList.toggle('fa-sun');
         });
 
-        // 6. Mobile Menu Toggle & Auto Close on Click
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
         mobileMenuBtn.addEventListener('click', () => {
